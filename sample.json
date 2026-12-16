@@ -1,0 +1,12 @@
+[
+  {
+    "id": "SeriesA",
+    "stars": 5,
+    "votes": 1
+  },
+  {
+    "id": "SeriesB",
+    "stars": 3,
+    "votes": 9
+  }
+]
