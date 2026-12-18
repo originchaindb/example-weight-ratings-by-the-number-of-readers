@@ -1,6 +1,6 @@
 # Weight ratings by the number of readers
 
-**Book subscriptions** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3702) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#weight-ratings-by-the-number-of-readers)
+**Book subscriptions** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3702)
 
 **Should one reader carry the same weight as nine?** An editor sees a five star series and a three star series. Averaging those scores equally would give each series the same influence.
 
